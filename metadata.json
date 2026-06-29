@@ -1,0 +1,6 @@
+{
+  "name": "VORTEX Premium Electronics",
+  "description": "An ultra-premium electronic flagship storefront featuring dynamic catalog filtering, active specifications comparison, smart shopping cart, and a server-side AI Technical Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
